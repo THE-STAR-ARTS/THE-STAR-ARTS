@@ -35,5 +35,7 @@ Serpent-of-Knowledge
 🌐 Connect With Me
 
 • GitHub: @THE-STAR-ARTS
+
 • Instagram: @the__star__arts
+
 • Email: craigkanyasa@gmail.com
